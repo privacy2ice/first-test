@@ -1,0 +1,47 @@
+.step1 h1 {
+  font-family: "League Spartan", sans-serif;
+  color: hsl(300, 43%, 22%);
+}
+.step1 {
+  width: 320px;
+  color: hsl(303, 10%, 53%);
+}
+.star-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: hsl(300, 43%, 22%);
+}
+.star1,
+.star2,
+.star3 {
+  display: flex;
+  background: hsl(300, 24%, 96%);
+  margin: 10px;
+  border-radius: 8px;
+  width: 350px;
+  height: 40px;
+}
+.reviews {
+  display: flex;
+  gap: 25px;
+  margin-top: 20px;
+}
+.review-card {
+  background: #502050;
+  color: white;
+  padding: 25px;
+  border-radius: 10px;
+}
+.review-info{
+  display: flex;
+  flex-direction: column;
+}
+
+.review-img img{
+  width: 40px;
+  border-radius: 50%;
+}
+.pan{
+  color: indianred;
+}
